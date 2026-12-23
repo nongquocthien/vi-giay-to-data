@@ -1,7 +1,7 @@
 {
-  "appVersionCode": 2,
-  "appVersionName": "1.1",
+  "appVersionCode": 3,
+  "appVersionName": "1.2",
   "apkUrl": "https://raw.githubusercontent.com/nongquocthien/vi-giay-to-data/main/ViGiayTo.apk",
-  "sha256": "602c6aedb3b0c747badf4ce718386271e48871a4f7c67612b39826414c61c489",
-  "notes": "Ví Giấy Tờ 1.1: giao diện full màn hình gọn gàng, cài đặt mini, chính sách bảo mật, cấm chụp màn hình giấy tờ."
+  "sha256": "6cba3ebfb6ad781fb55f463c36e48f173af5ed27c88ad0e57950ba2911444aec",
+  "notes": "Ví Giấy Tờ 1.2: giao diện giống mẫu chốt, màn chính thẻ tổng xanh, cài đặt mini, chính sách bảo mật, kiểm tra cập nhật, cấm chụp màn hình giấy tờ."
 }
